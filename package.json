@@ -1,0 +1,20 @@
+{
+  "name": "nodebackend",
+  "version": "1.0.0",
+  "description": "This is first node backend written by me",
+  "keywords": [
+    "Node",
+    "Backend"
+  ],
+  "license": "ISC",
+  "author": "Manav Dev Sharma",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.1",
+    "express": "^5.2.1"
+  }
+}
