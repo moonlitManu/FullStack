@@ -1,9 +1,14 @@
 import dotenv from 'dotenv';
 import express from 'express'
+import cors from cors
 
 dotenv.config()
 const app = express()
-
+app.use(cors({
+    origin:"https://moonlitmanu.github.io",
+    methods: ["GET", "POST", 'DELETE', "PUT"],
+    credentials: true
+}))
 const port = process.env.PORT || 3000
 //get method
 app.get("/api/jokes",(req, res)=>{
