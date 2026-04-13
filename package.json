@@ -8,7 +8,7 @@
   ],
   "license": "ISC",
   "author": "Manav Dev Sharma",
-  "type": "commonjs",
+  "type": "module",
   "main": "index.js",
   "scripts": {
     "start": "node index.js"
